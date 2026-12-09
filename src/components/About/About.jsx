@@ -41,11 +41,7 @@ const About = () => {
           </h3>
           {/* About Me Paragraph */}
           <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-10 mt-8 leading-relaxed">
-            I am a full-stack developer with over 2 years of experience in
-            building scalable web applications. Skilled in both front-end and
-            back-end development, I specialize in the MERN stack and other
-            modern technologies to create seamless user experiences and
-            efficient solutions.
+            I am an AI and machine learning engineer focused on building practical models, LLM workflows, and data-driven applications. Skilled in Python, Machine Learning, SQL, and cloud tools, I enjoy turning complex problems into reliable, production-ready systems that deliver real impact.
           </p>
           {/* Resume Button */}
           <a

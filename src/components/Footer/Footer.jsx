@@ -39,7 +39,7 @@ const Footer = () => {
         <div className="flex flex-wrap justify-center space-x-4 mt-6">
           {[
            // { icon: <FaFacebook />, link: "https://www.facebook.com/tarun.kaushik.3511041/" },
-            { icon: <FaTwitter />, link: "https://twitter.com/CodingMaster6?s=09" },
+            { icon: <FaTwitter />, link: "https://x.com/kushagrawho" },
             { icon: <FaLinkedin />, link: "https://linkedin.com/in/kushagra-singh-1b857a30a" },
             //{ icon: <FaInstagram />, link: "https://www.instagram.com/coding_.master/" },
             { icon: <FaGithub />, link: "https://github.com/kushagrawho" },
