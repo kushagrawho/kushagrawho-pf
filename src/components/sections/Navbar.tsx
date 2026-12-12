@@ -168,7 +168,7 @@ export default function Navbar({ onOpenCommand }: NavbarProps) {
               href={PROFILE.resumeUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="ml-1 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-violet-600 to-cyan-500 text-xs font-semibold text-white shadow-[0_0_24px_rgba(139,92,246,0.4)] hover:brightness-110 transition"
+              className="ml-1 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-gradient-to-r from-indigo-500 via-fuchsia-500 to-amber-500 text-xs font-semibold text-white shadow-[0_0_24px_rgba(236,72,153,0.38)] hover:brightness-110 transition"
             >
               <span>Resume</span>
               <ArrowUpRight className="w-3.5 h-3.5" />

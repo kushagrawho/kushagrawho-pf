@@ -44,10 +44,10 @@ export default function PortfolioApp() {
   return (
     <SmoothScrollProvider>
       <div className="relative min-h-screen bg-obsidian-950 text-slate-50 overflow-x-clip">
-        {/* Top Scroll Progress Laser */}
+        {/* Top Multi-Chromatic Scroll Progress Laser */}
         <motion.div
           style={{ scaleX }}
-          className="fixed top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-violet-500 via-fuchsia-400 to-cyan-400 origin-left z-[80] shadow-[0_0_12px_rgba(34,211,238,0.85)]"
+          className="fixed top-0 left-0 right-0 h-[2.5px] bg-gradient-to-r from-cyan-400 via-emerald-400 via-amber-400 to-pink-500 origin-left z-[80] shadow-[0_0_14px_rgba(245,158,11,0.85)]"
         />
 
         {/* Subtle Architectural Grid + Film Grain */}

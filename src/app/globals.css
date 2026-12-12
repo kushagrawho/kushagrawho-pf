@@ -80,9 +80,44 @@ body {
     0 0 0 1px rgba(139, 92, 246, 0.15);
 }
 
-/* Gradient text helper */
+/* Gradient text helpers — multi-chromatic section identities */
 .text-gradient-neural {
-  background: linear-gradient(120deg, #ffffff 10%, #c4b5fd 52%, #22d3ee 95%);
+  background: linear-gradient(115deg, #ffffff 5%, #38bdf8 40%, #c084fc 70%, #fbbf24 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gradient-emerald {
+  background: linear-gradient(120deg, #6ee7b7 0%, #2dd4bf 50%, #38bdf8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gradient-amber {
+  background: linear-gradient(120deg, #fde68a 0%, #f59e0b 50%, #fb7185 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gradient-fuchsia {
+  background: linear-gradient(120deg, #f0abfc 0%, #ec4899 48%, #60a5fa 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gradient-sapphire {
+  background: linear-gradient(120deg, #bae6fd 0%, #38bdf8 48%, #818cf8 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gradient-coral {
+  background: linear-gradient(120deg, #fda4af 0%, #fb923c 50%, #c084fc 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;

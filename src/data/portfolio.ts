@@ -58,6 +58,7 @@ export const PROFILE = {
   ],
   bio: "I am an AI and machine learning engineer focused on building practical models, LLM workflows, and data-driven applications. Skilled in Python, Machine Learning, SQL, and cloud tools, I enjoy turning complex problems into reliable, production-ready systems that deliver real impact.",
   profileImage: "/assets/profile2.png",
+  avatar3D: "/assets/avatar-3d-neural.jpg",
   resumeUrl:
     "https://drive.google.com/file/d/101Ez3Yu6NXDfllV6dCUp9OJG6U5TqfHf/view?usp=sharing",
   email: "singhkushagra.work@gmail.com",

@@ -57,11 +57,14 @@ export default function ContactSection() {
   };
 
   return (
-    <section id="contact" className="relative py-28 scroll-mt-16 px-5 sm:px-8 lg:px-12">
-      {/* Ambient bottom glow */}
+    <section
+      id="contact"
+      className="relative py-28 scroll-mt-16 px-5 sm:px-8 lg:px-12"
+    >
+      {/* Warm Coral-Amber Ambient Glow */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute bottom-0 left-1/2 -translate-x-1/2 w-[680px] h-[340px] rounded-full bg-gradient-to-r from-violet-600/20 via-purple-500/15 to-cyan-500/20 blur-[130px]"
+        className="pointer-events-none absolute bottom-0 left-1/2 -translate-x-1/2 w-[680px] h-[340px] rounded-full bg-gradient-to-r from-rose-500/20 via-amber-500/15 to-violet-500/20 blur-[135px]"
       />
 
       <div className="max-w-6xl mx-auto relative z-10">
@@ -70,6 +73,7 @@ export default function ContactSection() {
           eyebrow="Direct Transmission"
           title="Let&apos;s Build"
           highlight="Intelligent Systems"
+          theme="coral"
           subtitle="I'd love to hear from you—reach out for AI engineering roles, collaborations, or questions!"
         />
 
@@ -82,7 +86,12 @@ export default function ContactSection() {
             transition={{ duration: 0.65 }}
             className="lg:col-span-5 flex flex-col gap-5"
           >
-            <SpotlightCard className="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+            <SpotlightCard
+              spotlightColor="rgba(251, 113, 133, 0.22)"
+              className="p-6 sm:p-8 flex-1 flex flex-col justify-between relative"
+            >
+              <div className="absolute top-0 inset-x-0 h-[2px] bg-gradient-to-r from-rose-400 via-amber-400 to-violet-500 opacity-85" />
+
               <div>
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-400/25 mb-5">
                   <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
@@ -102,9 +111,9 @@ export default function ContactSection() {
                 </p>
 
                 {/* Direct Email Card */}
-                <div className="mt-6 p-4 rounded-2xl bg-obsidian-950/80 border border-white/10 flex items-center justify-between gap-3">
+                <div className="mt-6 p-4 rounded-2xl bg-obsidian-950/80 border border-rose-400/20 flex items-center justify-between gap-3">
                   <div className="flex items-center gap-3 min-w-0">
-                    <div className="w-10 h-10 rounded-xl bg-violet-500/15 border border-violet-400/25 flex items-center justify-center text-violet-300 shrink-0">
+                    <div className="w-10 h-10 rounded-xl bg-rose-500/15 border border-rose-400/25 flex items-center justify-center text-rose-300 shrink-0">
                       <Mail className="w-5 h-5" />
                     </div>
                     <div className="min-w-0">
@@ -113,7 +122,7 @@ export default function ContactSection() {
                       </p>
                       <a
                         href={PROFILE.socials.email}
-                        className="text-sm font-medium text-slate-200 hover:text-cyan-300 transition truncate block"
+                        className="text-sm font-medium text-slate-200 hover:text-amber-300 transition truncate block"
                       >
                         {PROFILE.email}
                       </a>
@@ -139,11 +148,11 @@ export default function ContactSection() {
                   href={PROFILE.socials.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex flex-col items-center justify-center gap-2 p-4 rounded-2xl bg-white/[0.03] hover:bg-violet-500/15 border border-white/[0.08] hover:border-violet-400/40 transition"
+                  className="group flex flex-col items-center justify-center gap-2 p-4 rounded-2xl bg-white/[0.03] hover:bg-amber-500/15 border border-white/[0.08] hover:border-amber-400/40 transition"
                 >
                   <FaGithub
                     size={22}
-                    className="text-slate-300 group-hover:text-white transition"
+                    className="text-slate-300 group-hover:text-amber-300 transition"
                   />
                   <span className="font-mono text-xs text-slate-400 group-hover:text-slate-200 flex items-center gap-0.5">
                     GitHub <ArrowUpRight className="w-3 h-3" />
@@ -153,11 +162,11 @@ export default function ContactSection() {
                   href={PROFILE.socials.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex flex-col items-center justify-center gap-2 p-4 rounded-2xl bg-white/[0.03] hover:bg-cyan-500/15 border border-white/[0.08] hover:border-cyan-400/40 transition"
+                  className="group flex flex-col items-center justify-center gap-2 p-4 rounded-2xl bg-white/[0.03] hover:bg-sky-500/15 border border-white/[0.08] hover:border-sky-400/40 transition"
                 >
                   <FaLinkedin
                     size={22}
-                    className="text-slate-300 group-hover:text-white transition"
+                    className="text-slate-300 group-hover:text-sky-300 transition"
                   />
                   <span className="font-mono text-xs text-slate-400 group-hover:text-slate-200 flex items-center gap-0.5">
                     LinkedIn <ArrowUpRight className="w-3 h-3" />
@@ -167,11 +176,11 @@ export default function ContactSection() {
                   href={PROFILE.socials.twitter}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex flex-col items-center justify-center gap-2 p-4 rounded-2xl bg-white/[0.03] hover:bg-purple-500/15 border border-white/[0.08] hover:border-purple-400/40 transition"
+                  className="group flex flex-col items-center justify-center gap-2 p-4 rounded-2xl bg-white/[0.03] hover:bg-rose-500/15 border border-white/[0.08] hover:border-rose-400/40 transition"
                 >
                   <FaXTwitter
                     size={20}
-                    className="text-slate-300 group-hover:text-white transition"
+                    className="text-slate-300 group-hover:text-rose-300 transition"
                   />
                   <span className="font-mono text-xs text-slate-400 group-hover:text-slate-200 flex items-center gap-0.5">
                     X / Twitter <ArrowUpRight className="w-3 h-3" />
@@ -189,10 +198,15 @@ export default function ContactSection() {
             transition={{ duration: 0.65 }}
             className="lg:col-span-7"
           >
-            <SpotlightCard className="p-6 sm:p-8 h-full">
+            <SpotlightCard
+              spotlightColor="rgba(251, 146, 60, 0.2)"
+              className="p-6 sm:p-8 h-full relative"
+            >
+              <div className="absolute top-0 inset-x-0 h-[2px] bg-gradient-to-r from-amber-400 via-rose-500 to-fuchsia-500 opacity-85" />
+
               <div className="flex items-center justify-between mb-6">
                 <div className="flex items-center gap-2">
-                  <Sparkles className="w-5 h-5 text-cyan-400" />
+                  <Sparkles className="w-5 h-5 text-amber-400" />
                   <h3 className="font-display text-xl sm:text-2xl font-bold text-white">
                     Send a Message
                   </h3>
@@ -202,11 +216,7 @@ export default function ContactSection() {
                 </span>
               </div>
 
-              <form
-                ref={formRef}
-                onSubmit={sendEmail}
-                className="space-y-4"
-              >
+              <form ref={formRef} onSubmit={sendEmail} className="space-y-4">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label
@@ -221,7 +231,7 @@ export default function ContactSection() {
                       name="user_name"
                       placeholder="Alex Rivera"
                       required
-                      className="w-full px-4 py-3.5 rounded-xl bg-obsidian-950/90 text-white placeholder:text-slate-600 border border-white/10 focus:outline-none focus:border-violet-400/70 focus:ring-2 focus:ring-violet-500/20 transition"
+                      className="w-full px-4 py-3.5 rounded-xl bg-obsidian-950/90 text-white placeholder:text-slate-600 border border-white/10 focus:outline-none focus:border-amber-400/70 focus:ring-2 focus:ring-amber-500/20 transition"
                     />
                   </div>
                   <div>
@@ -237,7 +247,7 @@ export default function ContactSection() {
                       name="user_email"
                       placeholder="alex@company.ai"
                       required
-                      className="w-full px-4 py-3.5 rounded-xl bg-obsidian-950/90 text-white placeholder:text-slate-600 border border-white/10 focus:outline-none focus:border-cyan-400/70 focus:ring-2 focus:ring-cyan-500/20 transition"
+                      className="w-full px-4 py-3.5 rounded-xl bg-obsidian-950/90 text-white placeholder:text-slate-600 border border-white/10 focus:outline-none focus:border-rose-400/70 focus:ring-2 focus:ring-rose-500/20 transition"
                     />
                   </div>
                 </div>
@@ -255,7 +265,7 @@ export default function ContactSection() {
                     name="subject"
                     placeholder="AI Engineer Role / Project Collaboration"
                     required
-                    className="w-full px-4 py-3.5 rounded-xl bg-obsidian-950/90 text-white placeholder:text-slate-600 border border-white/10 focus:outline-none focus:border-violet-400/70 focus:ring-2 focus:ring-violet-500/20 transition"
+                    className="w-full px-4 py-3.5 rounded-xl bg-obsidian-950/90 text-white placeholder:text-slate-600 border border-white/10 focus:outline-none focus:border-amber-400/70 focus:ring-2 focus:ring-amber-500/20 transition"
                   />
                 </div>
 
@@ -272,7 +282,7 @@ export default function ContactSection() {
                     rows={5}
                     placeholder="Tell me about the opportunity, project scope, or idea..."
                     required
-                    className="w-full px-4 py-3.5 rounded-xl bg-obsidian-950/90 text-white placeholder:text-slate-600 border border-white/10 focus:outline-none focus:border-cyan-400/70 focus:ring-2 focus:ring-cyan-500/20 transition resize-none"
+                    className="w-full px-4 py-3.5 rounded-xl bg-obsidian-950/90 text-white placeholder:text-slate-600 border border-white/10 focus:outline-none focus:border-rose-400/70 focus:ring-2 focus:ring-rose-500/20 transition resize-none"
                   />
                 </div>
 
@@ -286,7 +296,10 @@ export default function ContactSection() {
                       className="flex items-center gap-2.5 p-3.5 rounded-xl bg-emerald-500/15 border border-emerald-400/35 text-sm text-emerald-200"
                     >
                       <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                      <span>Message sent successfully! I&apos;ll get back to you soon.</span>
+                      <span>
+                        Message sent successfully! I&apos;ll get back to you
+                        soon.
+                      </span>
                     </motion.div>
                   )}
                   {status === "error" && (
@@ -310,7 +323,7 @@ export default function ContactSection() {
                     type="submit"
                     disabled={status === "sending"}
                     strength={0.14}
-                    className="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-violet-600 via-purple-600 to-cyan-500 text-sm sm:text-base font-semibold text-white shadow-[0_0_32px_rgba(139,92,246,0.4)] hover:shadow-[0_0_48px_rgba(34,211,238,0.45)] disabled:opacity-60 transition flex items-center justify-center gap-2.5"
+                    className="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-rose-500 via-orange-500 to-amber-500 text-sm sm:text-base font-semibold text-white shadow-[0_0_32px_rgba(244,63,94,0.38)] hover:shadow-[0_0_48px_rgba(245,158,11,0.45)] disabled:opacity-60 transition flex items-center justify-center gap-2.5"
                   >
                     {status === "sending" ? (
                       <>
